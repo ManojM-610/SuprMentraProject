@@ -1,0 +1,27 @@
+==============================================================
+  PATIENT INTENT ENGINE — ACCURACY REPORT (from log)
+==============================================================
+
+  Log rows analysed    : 3,489
+  Frames with gaze     : 2,252
+  Overall Accuracy     : 94.40%
+
+  Macro Precision : 66.52%
+  Macro Recall    : 52.01%
+  Macro F1-Score  : 55.42%
+
+  Per-class metrics (raw_gaze → stable_gaze):
+
+              precision    recall  f1-score   support
+
+        LEFT       0.87      0.65      0.74       113
+       RIGHT       0.94      0.87      0.90       119
+          UP       0.57      0.09      0.16        44
+        DOWN       0.00      0.00      0.00        11
+      CENTER       0.95      0.99      0.97      1965
+
+    accuracy                           0.94      2252
+   macro avg       0.67      0.52      0.55      2252
+weighted avg       0.93      0.94      0.93      2252
+
+==============================================================
